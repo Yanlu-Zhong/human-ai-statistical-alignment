@@ -1,0 +1,25 @@
+column,description
+rater_id,Anonymized human participant ID or LLM run ID
+subject,Internal numeric run/participant index from the analysis workbook; not a platform identifier
+phrase,English binomial phrase
+frequency,Raw 1-9 rating for perceived phrase frequency
+dispersion,Raw 1-9 rating for perceived contextual dispersion
+forward,Raw 1-9 rating for forward association/predictability of the final word
+backward,Raw 1-9 rating for backward association/predictability of the first word
+frequency_clean,Frequency rating after within-group 2.5-SD outlier marking
+dispersion_clean,Dispersion rating after within-group 2.5-SD outlier marking
+forward_clean,Forward association rating after within-group 2.5-SD outlier marking
+backward_clean,Backward association rating after within-group 2.5-SD outlier marking
+frequency_z,Within-rater standardized frequency rating
+dispersion_z,Within-rater standardized dispersion rating
+forward_z,Within-rater standardized forward association rating
+backward_z,Within-rater standardized backward association rating
+proficiency_label,Rater group label: Human, ChatGPT, LLaMA, or DeepSeek
+model_name,Human or model name
+frequency_coca_z,Standardized COCA-derived phrase frequency
+dispersion_coca_z,Negated standardized COCA-derived dispersion value used for alignment analysis
+forward_coca_z,Standardized COCA-derived forward association
+backward_coca_z,Standardized COCA-derived backward association
+*_quartile,Within-group quartile bin for standardized rating dimension
+*_corpus_quartile,Within-group quartile bin for matching corpus dimension
+*_abs_error,Absolute standardized deviation between rating and corpus statistic

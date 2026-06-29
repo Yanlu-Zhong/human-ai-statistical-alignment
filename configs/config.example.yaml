@@ -1,0 +1,27 @@
+models:
+  openai:
+    model: gpt-4o
+    temperature: 1.0
+    top_p: 1.0
+    max_tokens: 500
+    n_calls: 30
+  llama:
+    model: meta-llama/Llama-3.3-70B-Instruct
+    temperature: 1.0
+    top_p: 1.0
+    max_new_tokens: 500
+    do_sample: true
+    repetition_penalty: 1.0
+    n_calls: 30
+  deepseek:
+    model: deepseek-ai/DeepSeek-V3
+    temperature: 1.0
+    top_p: 1.0
+    max_new_tokens: 500
+    do_sample: true
+    repetition_penalty: 1.0
+    n_calls: 30
+analysis:
+  outlier_sd: 2.5
+  constant_response_threshold: 0.8
+  n_quartiles: 4

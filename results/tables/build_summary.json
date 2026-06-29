@@ -1,0 +1,11 @@
+{
+  "n_stimuli": 300,
+  "n_rater_runs_after_screen": 123,
+  "n_human_raters_after_screen": 33,
+  "n_llm_runs_after_screen": 90,
+  "n_rows_analysis_dataset": 36900,
+  "removed_constant_raters": [
+    "H007"
+  ],
+  "n_pairwise_sheets_exported": 28
+}

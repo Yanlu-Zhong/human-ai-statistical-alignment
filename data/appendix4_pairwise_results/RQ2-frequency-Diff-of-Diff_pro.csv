@@ -1,0 +1,19 @@
+contrast1,contrast,estimate,SE,z.ratio,p.value
+proficiency0 - proficiency1,frequency_coca_quartile1 - frequency_coca_quartile2,0.31450958578473,0.0346644157760945,9.07298100208063,5.19584375524573e-14
+proficiency0 - proficiency2,frequency_coca_quartile1 - frequency_coca_quartile2,0.378294610848099,0.0346598957135465,10.9144763150642,3.95239396766556e-14
+proficiency0 - proficiency3,frequency_coca_quartile1 - frequency_coca_quartile2,0.380058681213616,0.0346608570435711,10.9650687729924,3.5527136788005e-14
+proficiency1 - proficiency2,frequency_coca_quartile1 - frequency_coca_quartile2,0.0637850250633688,0.0355127493471854,1.79611621842577,0.275135222639591
+proficiency1 - proficiency3,frequency_coca_quartile1 - frequency_coca_quartile2,0.0655490954288862,0.035513687591082,1.84574173720407,0.251911110139883
+proficiency2 - proficiency3,frequency_coca_quartile1 - frequency_coca_quartile2,0.00176407036551735,0.0355092756345851,0.0496791425336535,0.99995600274739
+proficiency0 - proficiency1,frequency_coca_quartile1 - frequency_coca_quartile3,0.651850901675645,0.0426214357638961,15.2939686332157,0.0
+proficiency0 - proficiency2,frequency_coca_quartile1 - frequency_coca_quartile3,0.712135530462556,0.0426318713153921,16.7042991191766,0.0
+proficiency0 - proficiency3,frequency_coca_quartile1 - frequency_coca_quartile3,0.71796243113765,0.0426221653208205,16.84481362534,0.0
+proficiency1 - proficiency2,frequency_coca_quartile1 - frequency_coca_quartile3,0.060284628786911,0.0436515280740352,1.38104280529802,0.511259875806948
+proficiency1 - proficiency3,frequency_coca_quartile1 - frequency_coca_quartile3,0.066111529462005,0.0436420488517837,1.51485851836452,0.428489210255407
+proficiency2 - proficiency3,frequency_coca_quartile1 - frequency_coca_quartile3,0.00582690067509406,0.0436522404151002,0.133484573063939,0.999151408590387
+proficiency0 - proficiency1,frequency_coca_quartile2 - frequency_coca_quartile3,0.337341315890915,0.0355770323996811,9.48199703958274,3.39728245535298e-14
+proficiency0 - proficiency2,frequency_coca_quartile2 - frequency_coca_quartile3,0.333840919614457,0.0355702729327883,9.38539100459717,3.78586051397178e-14
+proficiency0 - proficiency3,frequency_coca_quartile2 - frequency_coca_quartile3,0.337903749924034,0.0355764733622318,9.49795519312925,3.36397576461422e-14
+proficiency1 - proficiency2,frequency_coca_quartile2 - frequency_coca_quartile3,-0.00350039627645782,0.0364484574132026,-0.0960368839969035,0.999682957232087
+proficiency1 - proficiency3,frequency_coca_quartile2 - frequency_coca_quartile3,0.000562434033118897,0.0364545084753942,0.0154283806486796,0.999998681052661
+proficiency2 - proficiency3,frequency_coca_quartile2 - frequency_coca_quartile3,0.00406283030957671,0.0364479117416578,0.111469494833448,0.999504834150882

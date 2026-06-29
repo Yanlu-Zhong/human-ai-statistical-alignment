@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: Human-AI Statistical Alignment in Multiword Expression Ratings
+message: Please cite the associated publication if you use this repository.
+authors:
+  - family-names: Zhong
+    given-names: Yanlu
+  - family-names: Todd
+    given-names: Simon J.
+  - family-names: Gries
+    given-names: Stefan Th.
+  - family-names: Brehm
+    given-names: Laurel
+year: 2026
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Zhong
+      given-names: Yanlu
+    - family-names: Todd
+      given-names: Simon J.
+    - family-names: Gries
+      given-names: Stefan Th.
+    - family-names: Brehm
+      given-names: Laurel
+  title: Metacognition of Frequency, Directional Association Strength, and Dispersion of MWEs in First and Second Language Speakers
+  journal: Studies in Second Language Acquisition
+  year: 2025
+  doi: 10.1017/S0272263125101411

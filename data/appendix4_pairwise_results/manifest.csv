@@ -1,0 +1,29 @@
+sheet_name,csv_file,n_rows,n_columns
+RQ1_Fixed Effects,RQ1_Fixed_Effects.csv,16,5
+RQ1_Estimated Marginal Means,RQ1_Estimated_Marginal_Means.csv,16,6
+RQ1_Pairwise Comparisons,RQ1_Pairwise_Comparisons.csv,120,5
+RQ1_Diff-of-Diff,RQ1_Diff-of-Diff.csv,36,6
+RQ2-frequency-EMMs (quartile x ,RQ2-frequency-EMMs_quartile_x.csv,12,6
+RQ2-frequency-Pairwise (all com,RQ2-frequency-Pairwise_all_com.csv,66,5
+RQ2-frequency-Diff-of-Diff (pro,RQ2-frequency-Diff-of-Diff_pro.csv,18,6
+RQ2-frequency-Fixed Effects,RQ2-frequency-Fixed_Effects.csv,48,5
+RQ2-freqTrends by prof (slopes),RQ2-freqTrends_by_prof_slopes.csv,36,6
+RQ2-frequency-Pairs of slopes,RQ2-frequency-Pairs_of_slopes.csv,54,6
+RQ2-dispersionEMMs (quartile x ,RQ2-dispersionEMMs_quartile_x.csv,12,6
+RQ2-dispersion-Pairwise (all co,RQ2-dispersion-Pairwise_all_co.csv,66,5
+RQ2-dispersion-Diff-of-Diff,RQ2-dispersion-Diff-of-Diff.csv,18,6
+RQ2-dispersion-Fixed Effects,RQ2-dispersion-Fixed_Effects.csv,48,5
+RQ2-dispersion-Trends by prof (,RQ2-dispersion-Trends_by_prof.csv,36,6
+RQ2-dispersion-Pairs of slopes,RQ2-dispersion-Pairs_of_slopes.csv,54,6
+RQ2-foward-EMMs (quartile x pro,RQ2-foward-EMMs_quartile_x_pro.csv,12,6
+RQ2-foward-Pairwise (all combos,RQ2-foward-Pairwise_all_combos.csv,66,5
+RQ2-foward-Diff-of-Diff (prof p,RQ2-foward-Diff-of-Diff_prof_p.csv,18,6
+RQ2-foward-Fixed Effects,RQ2-foward-Fixed_Effects.csv,48,5
+RQ2-foward-Trends by prof (slop,RQ2-foward-Trends_by_prof_slop.csv,36,6
+RQ2-foward-Pairs of slopes,RQ2-foward-Pairs_of_slopes.csv,54,6
+RQ2-backward-EMMs (quartile x p,RQ2-backward-EMMs_quartile_x_p.csv,12,6
+RQ2-backward-Pairwise (all comb,RQ2-backward-Pairwise_all_comb.csv,66,5
+RQ2-backward-Diff-of-Diff,RQ2-backward-Diff-of-Diff.csv,18,6
+RQ2-backward-Fixed Effects,RQ2-backward-Fixed_Effects.csv,48,5
+RQ2-backward-Trends by prof,RQ2-backward-Trends_by_prof.csv,36,6
+RQ2-backward-Pairs of slopes,RQ2-backward-Pairs_of_slopes.csv,54,6
