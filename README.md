@@ -113,11 +113,7 @@ human-ai-statistical-alignment/
 
 ## Citation
 
-If you use this repository, cite the related paper:
-
-Zhong, Y., Todd, S. J., Gries, S. T., & Brehm, L. (2025). *Metacognition of Frequency, Directional Association Strength, and Dispersion of MWEs in First and Second Language Speakers*. Studies in Second Language Acquisition. https://doi.org/10.1017/S0272263125101411
-
-Related LLM-rating paper:
+If you use this repository, cite the related LLM-rating paper:
 
 Zhong, Y., Todd, S. J., Xu, N., & Brehm, L. (2025). *Evaluating LLMs as proxies for humans in psycholinguistic ratings: A comparison of statistical knowledge*. Research Methods in Applied Linguistics, 4(3), 100274. https://doi.org/10.1016/j.rmal.2025.100274
 
